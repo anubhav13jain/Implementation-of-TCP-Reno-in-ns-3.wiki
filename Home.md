@@ -23,4 +23,4 @@
 * Tested the code with dumbbell topology and generated the graphs.
 
 ### Week 7 (5-9 November)
-* Started looking into test case creation for Tcp Reno. 
+* Started looking into the test case creation for TcpReno. 
